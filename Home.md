@@ -2,4 +2,7 @@ Welcome to the Calamity-Terminal wiki!
 This wiki is also open source haha because its just some text.
 Here are some insights.
 
-Calamity has 2 Easter eggs. The first egg can be found by typing in calamity to terminal. The second egg is by typing nothing in the browser command that shows you the password. Type password as a command and copy paste or rewrite the password boom nice!
+Calamity runs on python Nice!
+Calamity is filled with easter eggs wow!
+Calamity was originally made to run on incredibly low power systems like lower than raspi
+Calamity was originally meant to be a messenger for lower power systems then turned into the terminal it is today.
